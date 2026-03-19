@@ -1,0 +1,8 @@
+smolagents
+python-dotenv
+chromadb
+sentence-transformers
+requests
+markdownify
+google-generativeai
+litellm
